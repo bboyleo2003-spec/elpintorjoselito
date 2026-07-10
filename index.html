@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Pintor Joselito | Pintura Residencial y Comercial en Santo Domingo Este</title>
+<meta name="description" content="Servicio profesional de pintura interior y exterior para casas, apartamentos y locales comerciales en Santo Domingo Este, República Dominicana. Cotización gratis.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="has-splash">
+
+<!-- ============ SPLASH INTRO ============ -->
+<div class="splash" id="splash" role="dialog" aria-label="Video de introducción El Pintor Joselito">
+  <video class="splash-video" id="splashVideo" autoplay muted playsinline preload="auto" poster="assets/img/logo-brand.jpg">
+    <source src="assets/video/intro-splash.mp4" type="video/mp4">
+  </video>
+  <div class="splash-overlay"></div>
+
+  <div class="splash-content">
+    <img src="assets/img/logo-transparent.png" alt="El Pintor Joselito" class="splash-logo">
+    <p class="splash-tag">Color y vida para tu casa o negocio</p>
+  </div>
+
+  <div class="splash-controls">
+    <button class="splash-sound" id="splashSound" aria-label="Activar sonido" aria-pressed="false">
+      <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+      <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+    </button>
+    <button class="btn btn-primary splash-skip" id="splashSkip">
+      Saltar intro
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+
+  <div class="splash-progress"><span id="splashProgressBar"></span></div>
+</div>
+
+<a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#inicio" class="brand">
+      <img src="assets/img/logo-brand.jpg" alt="El Pintor Joselito - Servicio de Pintura Profesional" class="brand-logo">
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#antes-despues">Antes y Después</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#colores">Colores</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+18495847915" class="header-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>(849) 584-7915</span>
+      </a>
+      <a href="#contacto" class="btn btn-primary btn-header">Cotización Gratis</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg-shape shape-blue"></div>
+    <div class="hero-bg-shape shape-red"></div>
+    <div class="hero-bg-shape shape-yellow"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot dot-blue"></span> Santo Domingo Este, República Dominicana</p>
+        <h1>Le damos <span class="text-stroke">color</span> y vida a tu casa o negocio</h1>
+        <p class="hero-sub">Pintura profesional de interiores, exteriores, edificios y locales comerciales. Trabajo limpio, puntual y con acabado garantizado.</p>
+
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-primary btn-lg">
+            Solicitar Cotización Gratis
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="https://wa.me/18495847915" target="_blank" rel="noopener" class="btn btn-outline btn-lg">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.12-2.9-6.98A9.82 9.82 0 0 0 12.04 2zm5.8 14.14c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.12.11-1.8-.11-.42-.13-.96-.3-1.65-.6-2.9-1.26-4.8-4.17-4.94-4.36-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.28.58-.35.78-.35h.56c.18 0 .42-.03.65.5.24.56.8 1.95.87 2.09.07.14.12.3.02.49-.1.19-.15.3-.29.46-.15.17-.31.37-.44.5-.15.14-.3.3-.13.59.17.3.76 1.26 1.64 2.05 1.13 1 2.08 1.32 2.38 1.47.3.14.47.12.65-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.22.57.35.08.13.08.75-.16 1.43z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="40">0</span><span class="hero-stat-suffix">+</span>
+            <span class="hero-stat-label">Años de experiencia</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="480">0</span><span class="hero-stat-suffix">+</span>
+            <span class="hero-stat-label">Proyectos terminados</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="100">0</span><span class="hero-stat-suffix">%</span>
+            <span class="hero-stat-label">Clientes satisfechos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="paint-can-wrap">
+          <img src="assets/img/logo-transparent.png" alt="El Pintor Joselito - arte de marca" class="house-illustration">
+          <div class="floaty floaty-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5z"/></svg>
+            Colores premium
+          </div>
+          <div class="floaty floaty-2">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            Garantía de trabajo
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST STRIP ============ -->
+  <section class="trust-strip">
+    <div class="container trust-inner">
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4.5 8-11.8V5l-8-3-8 3v5.2C4 17.5 12 22 12 22z"/></svg>Garantía por escrito</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Puntualidad total</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg>Precios justos</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>Materiales de calidad</div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICIOS ============ -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center"><span class="dot dot-red"></span> Nuestros servicios</p>
+        <h2>Un color para cada espacio</h2>
+        <p class="section-sub">Pintamos por dentro y por fuera con la misma dedicación. Elige el servicio que necesitas.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal" style="--accent:var(--color-blue)">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></div>
+          <h3>Pintura de Interiores</h3>
+          <p>Salas, dormitorios, cocinas y baños con acabados lisos, mates o satinados que transforman cada ambiente.</p>
+        </article>
+
+        <article class="service-card reveal" style="--accent:var(--color-red)">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg></div>
+          <h3>Pintura de Exteriores</h3>
+          <p>Fachadas resistentes al sol, la humedad y la sal con pinturas elastoméricas de alta durabilidad.</p>
+        </article>
+
+        <article class="service-card reveal" style="--accent:var(--color-yellow-deep)">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M6 21V7l6-4 6 4v14M10 21v-5h4v5M9 10h2M13 10h2M9 14h2M13 14h2"/></svg></div>
+          <h3>Edificios y Condominios</h3>
+          <p>Áreas comunes, pasillos y fachadas de edificios residenciales con logística que no interrumpe tu día a día.</p>
+        </article>
+
+        <article class="service-card reveal" style="--accent:var(--color-blue-deep)">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3h18v14H7l-4 4V3z"/></svg></div>
+          <h3>Locales Comerciales</h3>
+          <p>Oficinas, colmados, salones y negocios pintados fuera de horario para no afectar tus ventas.</p>
+        </article>
+
+        <article class="service-card reveal" style="--accent:var(--color-red-deep)">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 4H4v16h16v-7M17.5 3.5a2.12 2.12 0 0 1 3 3L11 16l-4 1 1-4 9.5-9.5z"/></svg></div>
+          <h3>Resane y Reparación</h3>
+          <p>Sellamos grietas, hoyos y humedad antes de pintar para un acabado parejo que dura más tiempo.</p>
+        </article>
+
+        <article class="service-card reveal" style="--accent:var(--color-yellow)">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3v-6h6v6h3a1 1 0 001-1V10M9 21h6"/></svg></div>
+          <h3>Impermeabilización</h3>
+          <p>Protección de techos y azoteas contra filtraciones, ideal para la temporada de lluvia.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SHOWCASE ============ -->
+  <section class="section showcase-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center"><span class="dot dot-blue"></span> Nuestro trabajo</p>
+        <h2>Profesionales en cada etapa del proyecto</h2>
+        <p class="section-sub">Preparación cuidadosa, colores vibrantes y acabados que duran, por dentro y por fuera.</p>
+      </div>
+
+      <div class="showcase-grid reveal">
+        <figure class="showcase-item">
+          <img src="assets/img/paint1.jpg" alt="Pintores preparando y aplicando colores vibrantes en una pared" loading="lazy">
+          <figcaption>Preparación y color</figcaption>
+        </figure>
+        <figure class="showcase-item">
+          <img src="assets/img/color-selection.jpeg" alt="Pintor aplicando pintura azul en una pared interior con rodillo" loading="lazy">
+          <figcaption>Interiores con acabado perfecto</figcaption>
+        </figure>
+        <figure class="showcase-item">
+          <img src="assets/img/paint3.jpg" alt="Equipo de pintores aplicando pintura en una fachada exterior" loading="lazy">
+          <figcaption>Fachadas y exteriores</figcaption>
+        </figure>
+        <figure class="showcase-item">
+          <img src="assets/img/paint5.jpg" alt="Detalle de brocha aplicando pintura roja en una pared" loading="lazy">
+          <figcaption>Precisión en cada detalle</figcaption>
+        </figure>
+        <figure class="showcase-item">
+          <img src="assets/img/paint6.jpg" alt="Pared a medio pintar de azul, transición de gris a color vibrante" loading="lazy">
+          <figcaption>La transformación en progreso</figcaption>
+        </figure>
+        <figure class="showcase-item">
+          <img src="assets/img/paint7.jpg" alt="Latas de pintura de colores frente a una fachada en renovación con andamio" loading="lazy">
+          <figcaption>Listos para tu próximo proyecto</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ANTES Y DESPUES ============ -->
+  <section class="section section-alt" id="antes-despues">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center"><span class="dot dot-yellow"></span> Antes y después</p>
+        <h2>La transformación habla por sí sola</h2>
+        <p class="section-sub">Desliza la línea para ver el cambio. Fotos reales de proyectos terminados por El Pintor Joselito.</p>
+      </div>
+
+      <div class="ba-grid">
+        <figure class="ba-compare reveal" data-ba>
+          <div class="ba-frame">
+            <img src="assets/img/before-after/habitacion-despues.jpg" alt="Habitación pintada de color turquesa, resultado después del trabajo" class="ba-img ba-after">
+            <img src="assets/img/before-after/habitacion-antes.jpg" alt="Habitación con paredes amarillas antes de pintar, con escalera y muestras de color" class="ba-img ba-before" style="clip-path: inset(0 50% 0 0)">
+            <span class="ba-tag ba-tag-before">Antes</span>
+            <span class="ba-tag ba-tag-after">Después</span>
+            <div class="ba-handle" style="left:50%">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M8 6L2 12l6 6M16 6l6 6-6 6"/></svg>
+            </div>
+            <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Deslizar para comparar habitación antes y después">
+          </div>
+          <figcaption>Pintura de interiores</figcaption>
+        </figure>
+
+        <figure class="ba-compare reveal" data-ba>
+          <div class="ba-frame">
+            <img src="assets/img/before-after/recamara-despues.jpg" alt="Recámara pintada de gris oscuro, resultado después del trabajo" class="ba-img ba-after">
+            <img src="assets/img/before-after/recamara-antes.jpg" alt="Recámara con paredes blancas antes de pintar" class="ba-img ba-before" style="clip-path: inset(0 50% 0 0)">
+            <span class="ba-tag ba-tag-before">Antes</span>
+            <span class="ba-tag ba-tag-after">Después</span>
+            <div class="ba-handle" style="left:50%">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M8 6L2 12l6 6M16 6l6 6-6 6"/></svg>
+            </div>
+            <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Deslizar para comparar recámara antes y después">
+          </div>
+          <figcaption>Pintura de recámaras</figcaption>
+        </figure>
+      </div>
+
+      <div class="ba-gallery reveal">
+        <figure class="ba-gallery-item">
+          <img src="assets/img/before-after/03f43d13-d512-4c7b-8d75-b2205a9d2447.webp" alt="Sala antes y después de pintar, paredes rojas y verdes cambiadas a tonos claros" loading="lazy">
+        </figure>
+        <figure class="ba-gallery-item">
+          <img src="assets/img/before-after/4ae2619e-3da9-4432-b572-3cd708cc4ea6.webp" alt="Habitación antes y después, pared roja cambiada a verde claro" loading="lazy">
+        </figure>
+        <figure class="ba-gallery-item">
+          <img src="assets/img/before-after/b7bd24bf-edde-497c-b216-4a86ce4af349.webp" alt="Pasillo antes y después, colores rojo y verde oliva cambiados a tono neutro" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="ba-process reveal">
+        <img src="assets/img/paint4.jpg" alt="Pintor profesional aplicando pintura azul en una pared interior con andamio" loading="lazy">
+        <div class="ba-process-copy">
+          <h3>Cada detalle, cuidado</h3>
+          <p>Desde la preparación de la superficie hasta la última mano de pintura, nuestro equipo trabaja con orden, protección total del área y materiales de calidad para que el resultado se vea así de bien.</p>
+          <a href="#contacto" class="btn btn-primary">Quiero resultados así</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESO ============ -->
+  <section class="section section-alt" id="proceso">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center"><span class="dot dot-blue"></span> Cómo trabajamos</p>
+        <h2>De la visita a la última mano de pintura</h2>
+        <p class="section-sub">Un proceso simple y transparente, sin sorpresas ni costos ocultos.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-step reveal">
+          <div class="process-num">1</div>
+          <h3>Contacto y visita</h3>
+          <p>Nos escribes por WhatsApp o llamada y coordinamos una visita para ver el espacio.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-num">2</div>
+          <h3>Cotización gratis</h3>
+          <p>Te entregamos un presupuesto claro con materiales, tiempo y costo, sin compromiso.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-num">3</div>
+          <h3>Preparación</h3>
+          <p>Protegemos muebles y pisos, resanamos y lijamos las superficies antes de pintar.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-num">4</div>
+          <h3>Pintura y entrega</h3>
+          <p>Aplicamos el color elegido, limpiamos el área y te entregamos el trabajo terminado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COLORES ============ -->
+  <section class="section" id="colores">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center"><span class="dot dot-yellow"></span> Paleta de inspiración</p>
+        <h2>Colores vibrantes para tu próximo proyecto</h2>
+        <p class="section-sub">Te ayudamos a elegir la combinación perfecta para tu fachada o interior.</p>
+      </div>
+
+      <div class="colores-grid">
+        <div class="colores-photo-stack reveal">
+          <img src="assets/img/paint2.jpg" alt="Latas de pintura de colores vibrantes con abanico de muestras de color" class="colores-photo" loading="lazy">
+          <img src="assets/img/paint9.jpg" alt="Rueda de color, muestras y brochas sobre una mesa" class="colores-photo colores-photo-sm" loading="lazy">
+        </div>
+        <div class="swatch-grid reveal">
+          <div class="swatch" style="background:#1565D8">Azul Caribe</div>
+          <div class="swatch" style="background:#E31E24">Rojo Malecón</div>
+          <div class="swatch" style="background:#FFC530;color:#12203A">Amarillo Sol</div>
+          <div class="swatch" style="background:#00B8A9">Turquesa Coral</div>
+          <div class="swatch" style="background:#FF7A3D">Naranja Atardecer</div>
+          <div class="swatch" style="background:#8B5CF6">Violeta Tropical</div>
+          <div class="swatch" style="background:#12203A">Azul Noche</div>
+          <div class="swatch" style="background:#F4F6FB;color:#12203A;border:1px solid #E2E6F0">Blanco Arena</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ POR QUE ELEGIRNOS ============ -->
+  <section class="section section-dark" id="nosotros">
+    <div class="container why-grid">
+      <div class="why-copy reveal">
+        <p class="eyebrow"><span class="dot dot-yellow"></span> Por qué elegirnos</p>
+        <h2>40 años pintando hogares en Santo Domingo Este</h2>
+        <p class="section-sub light">Joselito y su equipo conocen cada rincón de Santo Domingo Este, Alma Rosa, Los Mina, San Isidro y alrededores. Trabajamos con orden, respeto por tu propiedad y materiales de primera calidad.</p>
+
+        <ul class="why-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Equipo profesional y uniformado</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Protección de muebles y pisos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Pinturas de marcas reconocidas</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Garantía de 1 año por escrito</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Limpieza total al terminar</li>
+        </ul>
+
+        <a href="#contacto" class="btn btn-accent btn-lg">Quiero mi cotización</a>
+      </div>
+
+      <div class="why-visual reveal">
+        <img src="assets/img/paint10.jpg" alt="Pintor profesional protegiendo muebles con plástico antes de pintar una pared roja" class="why-photo" loading="lazy">
+        <div class="stat-grid" aria-hidden="true">
+        <div class="stat-card">
+          <span class="stat-num">40+</span>
+          <span class="stat-label">Años de experiencia</span>
+        </div>
+        <div class="stat-card stat-card-alt">
+          <span class="stat-num">480+</span>
+          <span class="stat-label">Proyectos entregados</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Satisfacción</span>
+        </div>
+        <div class="stat-card stat-card-alt">
+          <span class="stat-num">1 año</span>
+          <span class="stat-label">De garantía</span>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIOS ============ -->
+  <section class="section" id="testimonios">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center"><span class="dot dot-red"></span> Testimonios</p>
+        <h2>Lo que dicen nuestros clientes</h2>
+      </div>
+
+      <div class="testimonial-track reveal">
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+          <p>"Pintaron toda mi casa en Alma Rosa en tres días, dejaron todo limpio y el color quedó exactamente como lo imaginé. Muy recomendados."</p>
+          <div class="testimonial-author">
+            <span class="avatar">MR</span>
+            <div><strong>María Rodríguez</strong><span>Alma Rosa, SDE</span></div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+          <p>"Contratamos a El Pintor Joselito para pintar el edificio del negocio. Trabajaron de noche para no afectar el horario y quedó impecable."</p>
+          <div class="testimonial-author">
+            <span class="avatar">JP</span>
+            <div><strong>Julio Pérez</strong><span>Los Mina, SDE</span></div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+          <p>"Muy puntuales y honestos con el precio. Repararon unas grietas que tenía en la fachada antes de pintar. Quedé encantada."</p>
+          <div class="testimonial-author">
+            <span class="avatar">CS</span>
+            <div><strong>Carmen Santos</strong><span>San Isidro, SDE</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULTADOS ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center"><span class="dot dot-yellow"></span> Resultados</p>
+        <h2>Espacios que transformamos</h2>
+        <p class="section-sub">Acabados vibrantes y duraderos que le dan una nueva cara a cada propiedad.</p>
+      </div>
+
+      <div class="resultados-grid reveal">
+        <figure class="resultados-item">
+          <img src="assets/img/paint8.jpg" alt="Sala amplia recién pintada en tono naranja vibrante" loading="lazy">
+          <figcaption>Color con carácter</figcaption>
+        </figure>
+        <figure class="resultados-item">
+          <img src="assets/img/paint12.jpg" alt="Vestíbulo y escalera de una casa recién pintada en tono dorado" loading="lazy">
+          <figcaption>Acabados de lujo</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BANNER ============ -->
+  <section class="cta-banner reveal">
+    <div class="container cta-banner-inner">
+      <h2>¿Listo para darle una nueva cara a tu propiedad?</h2>
+      <p>Escríbenos hoy y recibe tu cotización sin costo en menos de 24 horas.</p>
+      <div class="cta-banner-actions">
+        <a href="https://wa.me/18495847915" target="_blank" rel="noopener" class="btn btn-white btn-lg">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.12-2.9-6.98A9.82 9.82 0 0 0 12.04 2zm5.8 14.14c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.12.11-1.8-.11-.42-.13-.96-.3-1.65-.6-2.9-1.26-4.8-4.17-4.94-4.36-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.28.58-.35.78-.35h.56c.18 0 .42-.03.65.5.24.56.8 1.95.87 2.09.07.14.12.3.02.49-.1.19-.15.3-.29.46-.15.17-.31.37-.44.5-.15.14-.3.3-.13.59.17.3.76 1.26 1.64 2.05 1.13 1 2.08 1.32 2.38 1.47.3.14.47.12.65-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.22.57.35.08.13.08.75-.16 1.43z"/></svg>
+          Escribir por WhatsApp
+        </a>
+        <a href="tel:+18495847915" class="btn btn-outline-white btn-lg">Llamar ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="preguntas">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow center"><span class="dot dot-blue"></span> Preguntas frecuentes</p>
+        <h2>Todo lo que debes saber</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿Cuánto cuesta pintar una casa?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer"><p>El costo depende del tamaño, el estado de las paredes y el tipo de pintura. Por eso hacemos una visita y te damos una cotización gratis y sin compromiso.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿Cuánto tiempo tarda un trabajo de pintura?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer"><p>Un apartamento pequeño puede tomar de 2 a 3 días, mientras que una casa completa o un edificio puede tardar de 5 a 10 días, dependiendo del alcance del trabajo.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿Ofrecen garantía por el trabajo realizado?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer"><p>Sí, todos nuestros trabajos incluyen 1 año de garantía por escrito contra defectos de aplicación como descascarado o burbujas.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿En qué sectores trabajan?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer"><p>Cubrimos todo Santo Domingo Este, incluyendo Alma Rosa, Los Mina, San Isidro, Villa Duarte y Ozama, además de zonas cercanas del Gran Santo Domingo.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿Debo comprar yo la pintura?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer"><p>No es necesario. Nosotros nos encargamos de conseguir los materiales con marcas de calidad, o si lo prefieres, podemos usar la pintura que ya tengas.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="section section-alt" id="contacto">
+    <div class="container contact-grid">
+      <div class="contact-form-wrap reveal">
+        <p class="eyebrow"><span class="dot dot-red"></span> Contáctanos</p>
+        <h2>Solicita tu cotización gratis</h2>
+        <p class="section-sub">Completa el formulario y te responderemos en menos de 24 horas.</p>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Nombre completo *</label>
+              <input type="text" id="name" name="name" required autocomplete="name" placeholder="Ej. Juan Pérez">
+              <span class="field-error">Por favor ingresa tu nombre.</span>
+            </div>
+            <div class="form-field">
+              <label for="phone">Teléfono *</label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="(809) 000-0000">
+              <span class="field-error">Por favor ingresa un teléfono válido.</span>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="tucorreo@ejemplo.com">
+            <span class="field-error">Por favor ingresa un correo válido.</span>
+          </div>
+
+          <div class="form-field">
+            <label for="service">Tipo de servicio *</label>
+            <select id="service" name="service" required>
+              <option value="">Selecciona una opción</option>
+              <option value="interior">Pintura de interiores</option>
+              <option value="exterior">Pintura de exteriores</option>
+              <option value="edificio">Edificio o condominio</option>
+              <option value="comercial">Local comercial</option>
+              <option value="otro">Otro</option>
+            </select>
+            <span class="field-error">Por favor selecciona un servicio.</span>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Cuéntanos sobre tu proyecto</label>
+            <textarea id="message" name="message" rows="4" placeholder="Ej. Necesito pintar 3 habitaciones y la sala..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block">
+            Enviar solicitud
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+
+          <p class="form-success" id="formSuccess" role="status">¡Gracias! Hemos recibido tu solicitud y te contactaremos pronto.</p>
+        </form>
+      </div>
+
+      <div class="contact-info-wrap reveal">
+        <div class="contact-info-card">
+          <h3>Información de contacto</h3>
+          <ul class="contact-info-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><strong>Ubicación</strong><span><a href="https://www.google.com/maps?q=G558%2BGRH,+Santo+Domingo+Este,+Dominican+Republic" target="_blank" rel="noopener">G558+GRH, Santo Domingo Este, República Dominicana</a></span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div><strong>Teléfono / WhatsApp</strong><span>(849) 584-7915</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><path d="M2 6h20v12H2z"/></svg>
+              <div><strong>Correo</strong><span>info@elpintorjoselito.com</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <div><strong>Horario</strong><span>Lunes a Sábado, 7:00 am - 6:00 pm</span></div>
+            </li>
+          </ul>
+
+          <div class="social-row">
+            <a href="#" aria-label="Facebook" class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+            <a href="#" aria-label="Instagram" class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+            <a href="https://wa.me/18495847915" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.12-2.9-6.98A9.82 9.82 0 0 0 12.04 2z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="map-embed">
+          <iframe title="Mapa de Santo Domingo Este" src="https://www.openstreetmap.org/export/embed.html?bbox=-69.8589%2C18.4661%2C-69.8189%2C18.5061&layer=mapnik&marker=18.4861%2C-69.8389" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a class="map-embed-link" href="https://www.google.com/maps?q=G558%2BGRH,+Santo+Domingo+Este,+Dominican+Republic" target="_blank" rel="noopener">Ver en Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/img/logo-brand.jpg" alt="El Pintor Joselito" class="footer-logo">
+      <p>Servicio profesional de pintura residencial y comercial en Santo Domingo Este, República Dominicana.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook" class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+        <a href="#" aria-label="Instagram" class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="https://wa.me/18495847915" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.12-2.9-6.98A9.82 9.82 0 0 0 12.04 2z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Enlaces</h4>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Servicios</h4>
+      <ul>
+        <li><a href="#servicios">Pintura de interiores</a></li>
+        <li><a href="#servicios">Pintura de exteriores</a></li>
+        <li><a href="#servicios">Edificios y condominios</a></li>
+        <li><a href="#servicios">Locales comerciales</a></li>
+        <li><a href="#servicios">Impermeabilización</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Contacto</h4>
+      <ul>
+        <li>G558+GRH, Santo Domingo Este, R.D.</li>
+        <li><a href="tel:+18495847915">(849) 584-7915</a></li>
+        <li><a href="mailto:info@elpintorjoselito.com">info@elpintorjoselito.com</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; <span id="year"></span> El Pintor Joselito. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<a href="https://wa.me/18495847915" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.12-2.9-6.98A9.82 9.82 0 0 0 12.04 2zm5.8 14.14c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.12.11-1.8-.11-.42-.13-.96-.3-1.65-.6-2.9-1.26-4.8-4.17-4.94-4.36-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.28.58-.35.78-.35h.56c.18 0 .42-.03.65.5.24.56.8 1.95.87 2.09.07.14.12.3.02.49-.1.19-.15.3-.29.46-.15.17-.31.37-.44.5-.15.14-.3.3-.13.59.17.3.76 1.26 1.64 2.05 1.13 1 2.08 1.32 2.38 1.47.3.14.47.12.65-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.28.1 1.76.83 2.06.98.3.15.5.22.57.35.08.13.08.75-.16 1.43z"/></svg>
+</a>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

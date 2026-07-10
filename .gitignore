@@ -1,0 +1,13 @@
+# Unused/archived source images (not referenced by the site)
+_unused-assets/
+
+# Unrelated local binaries
+*.exe
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Claude Code local tooling (vendored skills + per-developer settings)
+.claude/skills/
+.claude/settings.local.json
